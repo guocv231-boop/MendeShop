@@ -1,0 +1,39 @@
+{
+    "profiles": {
+        "MendesShop": {
+            "commandName": "Project",
+            "launchBrowser": true,
+            "environmentVariables": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            },
+            "applicationUrl": "http://localhost:5000"
+        },
+        "IIS Express": {
+            "commandName": "IISExpress",
+            "launchBrowser": true,
+            "environmentVariables": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            }
+        }
+    },
+    "iisSettings": {
+        "windowsAuthentication": false,
+        "anonymousAuthentication": true,
+        "iisExpress": {
+            "applicationUrl": "http://localhost:5000",
+            "sslPort": 0
+        }
+    }
+}
+//```
+
+//4. Salva (Ctrl + S)
+
+//5. Agora, na barrinha de cima, onde tem o botão ▶️, **muda de "https" para "MendesShop"**
+
+//6. Clica no botão verde ▶️
+
+//
+//### **Deve abrir o navegador em:**
+//```
+//http://localhost:5000

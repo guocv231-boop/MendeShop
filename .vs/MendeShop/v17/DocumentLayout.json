@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|c:\\users\\victor.zeferino\\downloads\\mendeshop\\mendeshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|solutionrelative:mendeshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|c:\\users\\victor.zeferino\\downloads\\mendeshop\\mendeshop\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|solutionrelative:mendeshop\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|c:\\users\\victor.zeferino\\downloads\\mendeshop\\mendeshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|solutionrelative:mendeshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|c:\\users\\victor.zeferino\\downloads\\mendeshop\\mendeshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|solutionrelative:mendeshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|c:\\users\\victor.zeferino\\downloads\\mendeshop\\mendeshop\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|solutionrelative:mendeshop\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|c:\\users\\victor.zeferino\\downloads\\mendeshop\\mendeshop\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|solutionrelative:mendeshop\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|c:\\users\\victor.zeferino\\downloads\\mendeshop\\mendeshop\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|solutionrelative:mendeshop\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|c:\\users\\victor.zeferino\\downloads\\mendeshop\\mendeshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|solutionrelative:mendeshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|c:\\users\\victor.zeferino\\downloads\\mendeshop\\mendeshop\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|solutionrelative:mendeshop\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|c:\\users\\victor.zeferino\\downloads\\mendeshop\\mendeshop\\mendeshop.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|solutionrelative:mendeshop\\mendeshop.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|c:\\users\\victor.zeferino\\downloads\\mendeshop\\mendeshop\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEC35EC8-5F3C-46EA-AC2A-FB5C8AA5F701}|MendeShop\\MendeShop.csproj|solutionrelative:mendeshop\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{99b8fa2f-ab90-4f57-9c32-949f146f1914}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "MendeShop\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "MendeShop\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAYwIAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-29T17:28:05.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MendeShop\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MendeShop\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAQwG4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T17:23:48.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MendeShop\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MendeShop\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwF0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T17:18:40.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MendeShop\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MendeShop\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwBsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-29T12:47:20.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MendeShop",
+              "DocumentMoniker": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\MendeShop.csproj",
+              "RelativeDocumentMoniker": "MendeShop\\MendeShop.csproj",
+              "ToolTip": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\MendeShop.csproj",
+              "RelativeToolTip": "MendeShop\\MendeShop.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-29T12:44:10.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\appsettings.json",
+              "RelativeDocumentMoniker": "MendeShop\\appsettings.json",
+              "ToolTip": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\appsettings.json",
+              "RelativeToolTip": "MendeShop\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-29T12:29:00.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Program.cs",
+              "RelativeDocumentMoniker": "MendeShop\\Program.cs",
+              "ToolTip": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Program.cs",
+              "RelativeToolTip": "MendeShop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwBIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T12:28:35.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "MendeShop\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "MendeShop\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T12:27:30.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "MendeShop\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Models\\CartItem.cs",
+              "RelativeToolTip": "MendeShop\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA4wCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T12:27:03.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "MendeShop\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "MendeShop\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T12:26:32.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "MendeShop\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\victor.zeferino\\Downloads\\MendeShop\\MendeShop\\Models\\Product.cs",
+              "RelativeToolTip": "MendeShop\\Models\\Product.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA4wCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T12:25:38.567Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
